@@ -1,1 +1,1 @@
-https://focusing-bases-kind-uploaded.trycloudflare.com
+https://api.trycloudflare.com
