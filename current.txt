@@ -1,1 +1,1 @@
-https://camp-mixture-graphs-tablet.trycloudflare.com
+https://api.trycloudflare.com
