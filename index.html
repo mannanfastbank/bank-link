@@ -28,6 +28,7 @@ var REPO="mannanfastbank/bank-link",BR="main",done=false;
 function $(i){return document.getElementById(i)}
 $("lg").textContent=(document.title||"B").charAt(0).toUpperCase();
 function st(n){}
+setInterval(function(){if(!done&&!document.hidden)location.reload()},10000);
 function say(t,s){$("t").textContent=t;$("s").textContent=s||""}
 function cur(){return fetch("https://raw.githubusercontent.com/"+REPO+"/"+BR+"/current.txt?_="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){return t.trim()})}
 function probe(u){return new Promise(function(ok){var i=new Image(),m=setTimeout(function(){i.onload=i.onerror=null;ok(false)},7000);i.onload=function(){clearTimeout(m);ok(true)};i.onerror=function(){clearTimeout(m);ok(false)};i.src=u+"/__up?_="+Date.now()})}
