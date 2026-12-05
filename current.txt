@@ -1,1 +1,1 @@
-https://symptoms-vic-kim-boundary.trycloudflare.com
+https://api.trycloudflare.com
