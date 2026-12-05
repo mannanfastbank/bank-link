@@ -1,1 +1,1 @@
-https://reductions-near-excerpt-preceding.trycloudflare.com
+https://api.trycloudflare.com
