@@ -1,1 +1,1 @@
-https://losses-driving-porcelain-constraints.trycloudflare.com
+https://api.trycloudflare.com
